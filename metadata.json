@@ -1,0 +1,7 @@
+{
+  "name": "Professional Engineering Portfolio",
+  "description": "A high-performance, responsive portfolio for senior engineers featuring AI-driven interaction and modern UI/UX design.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
